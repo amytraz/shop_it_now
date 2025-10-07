@@ -80,7 +80,7 @@ export function CartSheet({ open, onOpenChange }: CartSheetProps) {
                     <div className="flex-1 min-w-0">
                       <h4 className="font-semibold truncate">{item.name}</h4>
                       <p className="text-sm text-muted-foreground">
-                        ${item.price.toFixed(2)}
+                        ₹{item.price.toFixed(2)}
                       </p>
                       <div className="flex items-center gap-2 mt-2">
                         <Button
@@ -137,18 +137,18 @@ export function CartSheet({ open, onOpenChange }: CartSheetProps) {
               <div className="space-y-2 w-full">
                 <div className="flex justify-between text-sm">
                   <span>Subtotal:</span>
-                  <span>${subtotal.toFixed(2)}</span>
+                  <span>₹{subtotal.toFixed(2)}</span>
                 </div>
                 {discount > 0 && (
                   <div className="flex justify-between text-sm text-success">
                     <span>Discount ({discount}%):</span>
-                    <span>-${(subtotal * (discount / 100)).toFixed(2)}</span>
+                    <span>-₹{(subtotal * (discount / 100)).toFixed(2)}</span>
                   </div>
                 )}
                 <Separator />
                 <div className="flex justify-between text-lg font-bold">
                   <span>Total:</span>
-                  <span className="text-primary">${total.toFixed(2)}</span>
+                  <span className="text-primary">₹{total.toFixed(2)}</span>
                 </div>
               </div>
 

@@ -85,7 +85,7 @@ export function CheckoutDialog({
         <DialogHeader>
           <DialogTitle>Checkout</DialogTitle>
           <DialogDescription>
-            Complete your purchase - Total: ${getTotalPrice().toFixed(2)}
+            Complete your purchase - Total: ₹{getTotalPrice().toFixed(2)}
           </DialogDescription>
         </DialogHeader>
 
@@ -161,7 +161,7 @@ export function CheckoutDialog({
                     Processing...
                   </>
                 ) : (
-                  `Pay $${getTotalPrice().toFixed(2)}`
+                  `Pay ₹${getTotalPrice().toFixed(2)}`
                 )}
               </Button>
             </DialogFooter>

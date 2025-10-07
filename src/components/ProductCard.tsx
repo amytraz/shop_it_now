@@ -37,7 +37,7 @@ export function ProductCard({ product }: ProductCardProps) {
           {product.description}
         </p>
         <p className="text-2xl font-bold text-primary">
-          ${product.price.toFixed(2)}
+          ₹{product.price.toFixed(2)}
         </p>
       </CardContent>
       <CardFooter className="p-4 pt-0">
